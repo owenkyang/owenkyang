@@ -3,30 +3,6 @@
 <!-- https://github.com/DenverCoder1/readme-typing-svg -->
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?lines=Student;Software+Engineer;Data+Scientist;Weight+Lifter;I+Can't+Cry+About+Having;A+Lot+On+My+Plate;When+My+Goal+Was+To+Eat)](https://git.io/typing-svg)
 
-
-I'm a third-year Data Science and Math-CS student at UC San Diego 🔱.
-
- I'm currently working at:
-  - 🍌 [Amazon Web Services](https://aws.amazon.com/athena/) as an incoming Software Development Engineering Intern! Working on AWS Athena! 
-  - ⚛️ [AIRE Labs](https://aobol.github.io/AoboLi/) as a Machine Learning Researcher, building a framework to streamline quantization and hyperparameter searching through Bayesian optimization. (HDSI Research Scholarship Project)
-  - 🧑🏻‍🏫 [Association for Computing Machinery (ACM) @ UCSD](https://acmucsd.com/) as a Professional Events Director, teaching how to approach Leetcode and other tech interview subjects!
-
-
- I previously was at:
-  - 🖥️ [AT&T](https://about.att.com/sites/labs), as a Software Engineering Intern where I worked on Multimodality Models and Backend Development.
-  - 🖥️ [Targify.io](https://www.linkedin.com/company/targify-io/about/), as a Software Engineering Intern where I worked on Full Stack development.
-
-Some Projects I am working on:
-  - SchedulEase:
-    - Do you hate manually inputting your timetable into your calendar?
-    - Is it painfully tedious to switch back and forth between your class syllabus and calendar to input every due date?
-    - Is being organized something you struggle with?
-   
-    Take a screenshot of any schedule: classes, syllabus, and use SchedulEase to automatically input it in your Google calendar!
-
-Hackathons:
-- [Big Data Hackathon](https://bigdataforsandiego.github.io/)
-   - CareDirect: Our team won $1000 for Most Innovative Project! Check it out here: https://github.com/BigDataForSanDiego/Team-229
 <!--
 **owenkyang/owenkyang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
